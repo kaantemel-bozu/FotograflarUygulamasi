@@ -1,0 +1,27 @@
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe.config
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).pdb
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.AssemblyReference.cache
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\_10ATP_3403_KAAN_TEMEL_BOZU__Fotoğraflar_.Form1.resources
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\_10ATP_3403_KAAN_TEMEL_BOZU__Fotoğraflar_.Properties.Resources.resources
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.GenerateResource.cache
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.CoreCompileInputs.cache
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).pdb
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe.config
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\ankara.jpg
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\istanbul.jpg
+C:\Users\kaanb\source\repos\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\galatakulesi.jpg
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\ankara.jpg
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\istanbul.jpg
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\galatakulesi.jpg
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe.config
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\bin\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).pdb
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.AssemblyReference.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\_10ATP_3403_KAAN_TEMEL_BOZU__Fotoğraflar_.Form1.resources
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\_10ATP_3403_KAAN_TEMEL_BOZU__Fotoğraflar_.Properties.Resources.resources
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.GenerateResource.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).csproj.CoreCompileInputs.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).exe
+D:\Kaan Temel BOZU\NTP\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar)\obj\Debug\10ATP_3403_KAAN_TEMEL_BOZU_(Fotoğraflar).pdb
